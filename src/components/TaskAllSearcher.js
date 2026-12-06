@@ -113,7 +113,6 @@ function TaskAllSearcher({
 
   return (
     <Searcher
-            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por entidade, fonte..." }}
             persistFilters
             searcherKey="tasks_management_all"
       module="tasksManagement"

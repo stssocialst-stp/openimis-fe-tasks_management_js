@@ -155,7 +155,6 @@ function TaskGroupsSearcher({
 
   return (
     <Searcher
-            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por grupo..." }}
             persistFilters
             searcherKey="tasks_management_groups"
       module="tasksManagement"
